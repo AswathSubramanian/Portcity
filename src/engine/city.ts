@@ -24,6 +24,8 @@ export interface CityHandle {
 export interface MountOptions {
   /** Called once the first frame has rendered. */
   onReady?: () => void;
+  /** Editor preview: skip the intro card and only take keys while focus is inside the city. */
+  preview?: boolean;
 }
 
 type PanelTarget = { id: string; name: string; kicker: string; color: string; intro: string; kind: 'about' | 'section' | 'mail'; section?: Section };
@@ -93,6 +95,7 @@ export function mountCity(container: HTMLElement, config: CityConfig, opts: Moun
   on(window, 'keydown', e => {
     if (!dom.viewer.hidden) { if (e.code === 'Escape') closeViewer(); if (e.code === 'ArrowLeft') openViewer(vi - 1); if (e.code === 'ArrowRight') openViewer(vi + 1); return; }
     if (isTyping(e)) return;
+    if (opts.preview && !dom.root.contains(document.activeElement) && document.activeElement !== document.body) return;
     if (state.ui === 'cinema') {
       if (e.code === 'Escape') exitCinema();
       else if (e.code === 'ArrowLeft') cin.show(cin.i - 1);
@@ -409,6 +412,7 @@ export function mountCity(container: HTMLElement, config: CityConfig, opts: Moun
     raf = requestAnimationFrame(tick);
   }
   renderer.compile(scene, camera);
+  if (opts.preview) { dom.intro.hidden = true; state.ui = 'play'; }
   raf = requestAnimationFrame(now => {
     last = now; tick(now);
     dom.go.disabled = false; dom.go.textContent = `Enter ${config.cityName}`;
