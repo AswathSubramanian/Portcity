@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "cityName": "Ashville",
+  "owner": {
+    "name": "Aswath Subramanian",
+    "firstName": "Aswath",
+    "title": "Product Manager",
+    "email": "aswathsubramanian5@gmail.com"
+  },
+  "intro": {
+    "tagline": "Aswath's portfolio",
+    "welcome": "Welcome to my city. Every landmark holds a chapter of my work, and the locals have a few things to say about me."
+  },
+  "about": {
+    "kicker": "Product Manager · Mayor of Ashville",
+    "color": "#2a6a3a",
+    "intro": "Product manager with 5+ years of 0→1 launches, growth strategy and funnel optimisation across SaaS, fintech, edtech and AI. I turn data into revenue decisions, build CRM and lead-lifecycle systems that scale, and lead cross-functional teams through ambiguity.",
+    "entries": [
+      { "title": "At a glance", "stats": [
+        { "value": "5+", "label": "years in product" },
+        { "value": "4", "label": "sectors: SaaS, fintech, edtech, AI" },
+        { "value": "CSPO", "label": "certified" } ] },
+      { "title": "Get in touch", "text": "aswathsubramanian5@gmail.com", "links": [
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/aswath-subramanian-k-r/" },
+        { "label": "Portfolio", "url": "https://aswath.designfolio.me/" },
+        { "label": "Email me", "url": "mailto:aswathsubramanian5@gmail.com" } ] }
+    ]
+  },
+  "sections": [
+    {
+      "id": "career", "name": "Career Tower", "kicker": "Careers", "shortName": "Career", "tagline": "Careers", "color": "#2f6fdb",
+      "intro": "Every floor is a chapter of my work, newest at the top: 5+ years across SaaS, fintech, edtech and AI.",
+      "entries": [
+        { "title": "Product Manager", "meta": "ASL (UniScholars, UniEssential) · Mumbai · Feb 2025 – present",
+          "stats": [
+            { "value": "₹3.5 Cr", "label": "cross-sell revenue for UniCreds" },
+            { "value": "+44%", "label": "lead-form conversion" },
+            { "value": "55%", "label": "gain in agent efficiency" } ],
+          "bullets": [
+            "Own the end-to-end customer lifecycle across Growth, Operations and CX, and the roadmap for lead generation, qualification and conversion.",
+            "Shipped 8 major features adopted by 100+ agents, lifting agent efficiency by 55%.",
+            "Built cross-sell avenues across business units that drove ₹3.5 Cr for UniCreds, 30% of its total revenue.",
+            "Redesigned the main lead form: +44% conversion and 30% lower cost per qualified lead.",
+            "Launched UniEssential, Voice AI lead qualification, an automated Commission Engine and a virtual-events playbook. Their stories are in The Workshop." ] },
+        { "title": "Product Manager", "meta": "Netmind.AI · London, UK · Nov 2022 – Nov 2024",
+          "text": "An AI R&D company running a decentralised compute platform for training models and running inference.",
+          "stats": [
+            { "value": "+25%", "label": "user base" },
+            { "value": "$110K", "label": "monthly revenue" },
+            { "value": "20%", "label": "faster sprints" } ],
+          "bullets": [
+            "Led growth and go-to-market initiatives that grew the user base 25% and generated $110,000 in monthly revenue.",
+            "Ran A/B tests and in-depth analyses that cut time-to-value by 15%.",
+            "Owned the roadmap and backlog, aligning features with business goals and client needs; Agile practices made sprints 20% faster." ] },
+        { "title": "Co-founder & Product Manager", "meta": "Alfheimr Technologies · Chennai · Nov 2019 – Aug 2021",
+          "stats": [
+            { "value": "+40%", "label": "revenue" },
+            { "value": "4+", "label": "digital products" } ],
+          "bullets": [
+            "Led UI/UX designers, developers and vendors building edtech and fintech SaaS for B2B and B2C, growing revenue 40%.",
+            "Set the product vision and roadmap for 4+ products, using Agile and Waterfall.",
+            "Ran client and internal workshops for backlog building, discovery and competitive analysis." ] },
+        { "title": "Co-founder", "meta": "Big Bang Innovation Garage · Chennai · Jan – Aug 2020",
+          "text": "A design-thinking studio with the ambition to be the IDEO of India, building human-centred SaaS products for SME entrepreneurs." }
+      ]
+    },
+    {
+      "id": "projects", "name": "The Workshop", "kicker": "Projects & 0→1 builds", "shortName": "Builds", "tagline": "0→1 builds", "color": "#ef8a1f",
+      "intro": "The things I have taken from a blank page to launch.",
+      "entries": [
+        { "title": "UniEssential", "meta": "Student eCommerce marketplace · ASL · 2025",
+          "stats": [ { "value": "₹30L+", "label": "revenue" }, { "value": "20+", "label": "partnerships" }, { "value": "5", "label": "months" } ],
+          "text": "Conceived, built and launched a multi-category marketplace for students from 0 to 1 with a lean four-person team, owning product, go-to-market and partnerships.",
+          "tags": ["0→1", "Marketplace", "GTM", "Partnerships"] },
+        { "title": "Voice AI lead qualifier", "meta": "ASL",
+          "stats": [ { "value": "50%", "label": "less manual screening" } ],
+          "text": "A net-new first layer of lead qualification: Voice AI agents that screen leads before they reach the team.",
+          "tags": ["Voice AI", "Automation", "Lead qualification"] },
+        { "title": "Commission Engine", "meta": "ASL",
+          "stats": [ { "value": "60+", "label": "university partners" }, { "value": "130+", "label": "contracts turned into rules" } ],
+          "text": "Led discovery, the PRD and the MVP roadmap with Finance, Ops and Engineering, replacing manual spreadsheets with real-time, auditable commission tracking.",
+          "tags": ["0→1", "Rules engine", "Finance ops"] },
+        { "title": "Virtual events playbook", "meta": "ASL",
+          "stats": [ { "value": "17", "label": "events" }, { "value": "8,008", "label": "registrations" }, { "value": "₹4.92 Cr", "label": "attributed pipeline" } ],
+          "text": "Ran 17 virtual acquisition events end to end, then standardised them into a repeatable playbook with SOPs and templated landing pages.",
+          "tags": ["Growth", "Playbook"] }
+      ]
+    },
+    {
+      "id": "education", "name": "Ashville Academy", "kicker": "Education", "shortName": "Education", "tagline": "Education", "color": "#d64545",
+      "intro": "Where I learned to build ventures and the businesses around them.",
+      "entries": [
+        { "title": "Master's in Innovation Management & Entrepreneurship", "meta": "University of Manchester, UK · 2022", "text": "Graduated with distinction.",
+          "bullets": ["Thesis, also with distinction: “A Screening Framework for Venture Capitalists to Curate Potential Digital Startups”."], "tags": ["Distinction"] },
+        { "title": "Bachelor of Business Administration", "meta": "Hindustan University, India · 2019", "text": "Graduated first class with distinction.",
+          "bullets": ["Nominated Alumni Ambassador for the class of 2019."], "tags": ["First class", "Distinction"] }
+      ]
+    },
+    {
+      "id": "skills", "name": "Skills Forge", "kicker": "Skill sets", "shortName": "Skills", "tagline": "Skill sets", "color": "#119e94",
+      "intro": "The tools I reach for, sharpened over 5+ years of shipping.",
+      "entries": [
+        { "title": "Product & growth", "tags": ["Growth strategy", "Data-driven decisions", "Market analysis", "Backlog management", "Agile methodologies"] },
+        { "title": "Discovery & design", "tags": ["Design thinking", "UX research", "Prototyping", "Workshop facilitation"] },
+        { "title": "People", "tags": ["Stakeholder management", "Leading cross-functional teams"] },
+        { "title": "Tools & tech", "tags": ["Jira", "SQL", "Figma", "Google Analytics", "API integration", "Voice AI"] }
+      ]
+    },
+    {
+      "id": "certs", "name": "Hall of Records", "kicker": "Certifications", "shortName": "Records", "tagline": "Certifications", "color": "#c99512",
+      "intro": "Credentials on record.",
+      "entries": [
+        { "title": "Certified Scrum Product Owner (CSPO)", "meta": "Scrum Alliance",
+          "text": "Certified in the Scrum product owner role: owning the backlog, maximising value, and working closely with the team and stakeholders." }
+      ]
+    },
+    {
+      "id": "theatre", "name": "Theatre", "kicker": "Life in pictures", "shortName": "Theatre", "tagline": "Life in pictures", "color": "#9b3dd6",
+      "intro": "Now showing: photos and videos from life outside work.",
+      "entries": []
+    }
+  ],
+  "theatre": {
+    "marquee": "Now showing: my life",
+    "media": []
+  },
+  "locals": [
+    { "name": "A teammate from ASL", "role": "Recommendation coming soon",
+      "look": { "shirt": "#e76f51", "pants": "#264653", "skin": "#c68c5a", "hair": "#2b1d14" },
+      "lines": ["Oh, hello! You found the Career Tower.", "I have a few words about working with Aswath at ASL. Check back soon, they are on their way."] },
+    { "name": "A colleague from Netmind.AI", "role": "Recommendation coming soon",
+      "look": { "shirt": "#8e7dbe", "pants": "#3a3a48", "skin": "#f1c9a5", "hair": "#c9a15a", "style": "long" },
+      "lines": ["Hi there! Lovely sunset, right?", "Aswath and I go back to London. My recommendation is being written, come back soon."] },
+    { "name": "A co-founder from Alfheimr", "role": "Recommendation coming soon",
+      "look": { "shirt": "#3d7dd8", "pants": "#2f2f36", "skin": "#8d5a3b", "hair": "#1b1410", "style": "cap", "hat": "#e9c46a" },
+      "lines": ["Welcome to the Workshop side of town.", "Building startups with Aswath is a story worth telling. I will tell it here soon."] },
+    { "name": "A classmate from Manchester", "role": "Recommendation coming soon",
+      "look": { "shirt": "#d64545", "pants": "#2b2d42", "skin": "#e0ac7e", "hair": "#4a2c1d", "style": "bun" },
+      "lines": ["Ah, a visitor to the Academy!", "I studied alongside Aswath. My recommendation is coming soon."] },
+    { "name": "A mentor", "role": "Recommendation coming soon",
+      "look": { "shirt": "#5c6b73", "pants": "#22303c", "skin": "#b07650", "hair": "#d8d8d8" },
+      "lines": ["The Forge is where the skills get sharpened.", "I have watched Aswath grow. I will share my thoughts here soon."] },
+    { "name": "A client", "role": "Recommendation coming soon",
+      "look": { "shirt": "#2a9d8f", "pants": "#3d405b", "skin": "#f3d2b3", "hair": "#7a3b1e", "style": "long" },
+      "lines": ["Hello! Lovely day in Ashville.", "Aswath built products for us. My recommendation will be posted here soon."] },
+    { "name": "A friend", "role": "Recommendation coming soon",
+      "look": { "shirt": "#f4a261", "pants": "#2f3a56", "skin": "#9c6644", "hair": "#111111", "style": "cap", "hat": "#264653" },
+      "lines": ["This plot will be Aswath's home one day.", "I know him outside of work too. Check back soon for my two cents."] }
+  ],
+  "mailbox": {
+    "kicker": "Get in touch",
+    "color": "#ff3ea5",
+    "intro": "Leave your name and email and I'll get back to you. Your note opens in your own email app, ready to send."
+  }
+}
