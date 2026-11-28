@@ -9,6 +9,7 @@ export default function Home() {
         <Link href="/demo" style={{ display: 'inline-block', padding: '12px 24px', borderRadius: 14, background: '#ff3ea5', color: '#fff', fontWeight: 800, textDecoration: 'none' }}>
           Walk the demo city
         </Link>
+        <p style={{ marginTop: 16 }}><Link href="/app" style={{ color: '#1c1726', fontWeight: 700 }}>Build your own city</Link></p>
       </div>
     </main>
   );

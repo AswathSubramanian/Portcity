@@ -2,6 +2,6 @@ import { defineConfig } from 'vitest/config';
 import path from 'node:path';
 
 export default defineConfig({
-  resolve: { alias: { '@': path.resolve(__dirname, 'src'), '@seed': path.resolve(__dirname, 'seed') } },
+  resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src'), '@seed': path.resolve(import.meta.dirname, 'seed'), 'server-only': path.resolve(import.meta.dirname, 'tests/stubs/empty.ts') } },
   test: { environment: 'node', include: ['tests/**/*.test.ts'] },
 });

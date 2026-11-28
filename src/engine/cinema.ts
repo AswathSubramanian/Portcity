@@ -127,17 +127,17 @@ export class Cinema {
     if (s.card) return this.drawCard(s);
     if (s.type === 'video') {
       this.drawCard({ kicker: 'Loading' });
-      const v = document.createElement('video'); v.src = s.src; v.playsInline = true; v.muted = this.muted; v.preload = 'auto';
+      const v = document.createElement('video'); v.crossOrigin = 'anonymous'; v.src = s.src; v.playsInline = true; v.muted = this.muted; v.preload = 'auto';
       v.onended = () => { if (this.video === v) this.show(this.i + 1); };
       v.onerror = () => { if (this.video === v) { this.video = null; this.drawCard({ title: 'Oops', sub: "This video couldn't load." }); } };
       this.video = v; v.play().catch(() => { v.muted = this.muted = true; v.play().catch(() => {}); this.ui.setSoundLabel(this.muted); });
       if (!this.playing) v.pause(); this.ui.setSoundLabel(this.muted); return;
     }
-    let img = this.cache[s.src]; if (!img) { img = new Image(); img.src = s.src; this.cache[s.src] = img; }
+    let img = this.cache[s.src]; if (!img) { img = new Image(); img.crossOrigin = 'anonymous'; img.src = s.src; this.cache[s.src] = img; }
     const go = () => { if (this.slides()[this.i] === s) this.drawFit(img, img.naturalWidth, img.naturalHeight); };
     if (img.complete && img.naturalWidth) go();
     else { this.drawCard({ kicker: 'Loading' }); img.onload = go; img.onerror = () => { if (this.slides()[this.i] === s) this.drawCard({ title: 'Oops', sub: "This photo couldn't load." }); }; }
-    const nx = list[(this.i + 1) % list.length]; if (nx && !nx.card && nx.type === 'photo' && !this.cache[nx.src]) { const pre = new Image(); pre.src = nx.src; this.cache[nx.src] = pre; }
+    const nx = list[(this.i + 1) % list.length]; if (nx && !nx.card && nx.type === 'photo' && !this.cache[nx.src]) { const pre = new Image(); pre.crossOrigin = 'anonymous'; pre.src = nx.src; this.cache[nx.src] = pre; }
   }
 
   togglePlay() {
